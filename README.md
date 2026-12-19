@@ -1,6 +1,6 @@
 # Load-test-on-D.C-Shunt-Generator
-## NAME: Chezian A
-## REG NO:212223030006
+## NAME: Mohamed apsar.S
+## REG NO:212223030022
 ## Aim:
 To conduct load test on separately excited generators and to obtain the characteristics
 ## Apparatus Required:
